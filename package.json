@@ -22,7 +22,7 @@
     "@fontsource-variable/noto-sans-jp": "^5.3.1",
     "@fontsource-variable/noto-serif-jp": "^5.3.1",
     "@fontsource-variable/source-serif-4": "^5.3.1",
-    "@litert-lm/core": "0.19.0",
+    "@litert-lm/core": "0.21.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

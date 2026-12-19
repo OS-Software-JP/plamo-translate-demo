@@ -22,7 +22,7 @@ PLaMo Translate Demo は、PLaMo 3 Translate をブラウザの中だけで動�
 | UI | React 19 (関数コンポーネントと Hooks のみ) |
 | スタイル | Tailwind CSS 4 + daisyUI 5 |
 | ビルド | Vite 8 |
-| 推論 | LiteRT-LM (`@litert-lm/core` 0.19.0、完全一致で固定) |
+| 推論 | LiteRT-LM (`@litert-lm/core` 0.21.0、完全一致で固定) |
 | Lint | ESLint (typescript-eslint、react-hooks) |
 
 `@litert-lm/core` の版は、モデルの検証をこの版で行っているので固定しています。上げるときは `bun run verify` で参照出力との照合をやり直します。

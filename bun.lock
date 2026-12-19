@@ -9,7 +9,7 @@
         "@fontsource-variable/noto-sans-jp": "^5.3.1",
         "@fontsource-variable/noto-serif-jp": "^5.3.1",
         "@fontsource-variable/source-serif-4": "^5.3.1",
-        "@litert-lm/core": "0.19.0",
+        "@litert-lm/core": "0.21.0",
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
       },
@@ -118,9 +118,9 @@
 
     "@keyv/serialize": ["@keyv/serialize@1.1.1", "", {}, "sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA=="],
 
-    "@litert-lm/core": ["@litert-lm/core@0.19.0", "", { "dependencies": { "@litertjs/wasm-utils": "^2.0.0" } }, "sha512-v9FJvlGu3CDEmo0t/02bBu6ZGdxndR1CBlyebwsmHSAnQ0WH1XmT2g0QiXzdCG/TGd+ffTroN50zlS0ePgCFiw=="],
+    "@litert-lm/core": ["@litert-lm/core@0.21.0", "", { "dependencies": { "@litertjs/utils": "^2.6.0" } }, "sha512-M/iVJujd5lLngyQ2cjhsA381Ooyax3IUQWn6Ec0bs5EOIHg0vt5/TPDCErcSQv3CClhvMz197McTbhUNkShc2w=="],
 
-    "@litertjs/wasm-utils": ["@litertjs/wasm-utils@2.6.0", "", {}, "sha512-rxARtl8owf+aPV2TsMiAClYDBaEDemML3PjrzBxIpGCvv6POswR7068Kt0sIkrK5XvKkY2Z+JLcm3a9CHmvuUg=="],
+    "@litertjs/utils": ["@litertjs/utils@2.6.0", "", {}, "sha512-eQCk6M2AadRXhPqVn0ax8g9Dgw790Q2cBXfkivBiuSWTUra68KSacglfdok96yKyxHcCDhQnm0wk+xLfNNIX3A=="],
 
     "@oxc-project/types": ["@oxc-project/types@0.156.0", "", {}, "sha512-1Duyg48TdJNdyhEB8Xn1L36bT9Pv6GUtlKjHxOys8xkaF/rQq3XJE+bAurSK/AgIz5mGFsb77cn9Pb20+WCScw=="],
 

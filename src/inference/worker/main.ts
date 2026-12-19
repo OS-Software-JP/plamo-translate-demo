@@ -127,8 +127,7 @@ async function load(request: LoadRequest): Promise<LoadResult> {
     model: patched ?? file,
     backend: Backend.GPU,
     benchmarkEnabled: true,
-    // 省略すると SDK が 4096 トークンまでに制限する。
-    mainExecutorSettings: {maxNumTokens: contextLength},
+    maxNumTokens: contextLength,
   });
   // 初めて読み込むときは、完了時点で GPU に数秒分の処理が残っている。
   await device.queue.onSubmittedWorkDone();
@@ -308,7 +307,7 @@ async function generate(
     if (watchdog !== null) clearInterval(watchdog);
     conversation = null;
     // 原文の処理中に停止したときは、ここで処理の完了を待つ (GPU が空くまで戻らない)。
-    await current.delete();
+    await current.close();
     // GPU のエラーは GPU の処理が動くまで届かない。壊れた訳文を正常に見せないよう、届けてから結果を返す。
     await gpuDevice?.queue.onSubmittedWorkDone();
   }
